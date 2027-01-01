@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Smartwatch</title>
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      min-height: 100vh;
+      margin: 0;
+      display: grid;
+      place-items: center;
+      background: #e8edf2;
+      font-family: system-ui, sans-serif;
+    }
+
+    .watch {
+      position: relative;
+      width: 220px;
+      height: 420px;
+      display: grid;
+      place-items: center;
+    }
+
+    .strap {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      width: 130px;
+      border-radius: 35px;
+      background: linear-gradient(90deg, #242b34, #495462 50%, #242b34);
+    }
+
+    .case {
+      position: relative;
+      width: 220px;
+      height: 250px;
+      padding: 10px;
+      border-radius: 52px;
+      background: linear-gradient(135deg, #717d89, #202731 60%, #66727d);
+      box-shadow: 0 18px 30px #18212d55;
+    }
+
+    .case::after {
+      content: "";
+      position: absolute;
+      top: 68px;
+      right: -9px;
+      width: 9px;
+      height: 36px;
+      border-radius: 0 5px 5px 0;
+      background: #596572;
+    }
+
+    .screen {
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      border: 3px solid #080b10;
+      border-radius: 43px;
+      color: #fff;
+      background: radial-gradient(circle at 50% 25%, #233d56, #080d15 75%);
+    }
+
+    .date {
+      color: #a7d7f4;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: .12em;
+    }
+
+    .time {
+      margin: 8px 0;
+      font-size: 48px;
+      font-weight: 300;
+      line-height: 1;
+      letter-spacing: -.05em;
+    }
+
+    .activity {
+      color: #a9e3cb;
+      font-size: 13px;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="watch" role="img" aria-label="Illustration of a smartwatch showing 10:08 on Monday the 12th">
+      <div class="strap"></div>
+      <div class="case">
+        <div class="screen" aria-hidden="true">
+          <div class="date">MON 12</div>
+          <div class="time">10:08</div>
+          <div class="activity">● &nbsp; 6,420 STEPS</div>
+        </div>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
